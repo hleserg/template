@@ -19,23 +19,23 @@ classifiers = [
     "Typing :: Typed",
 ]
 dependencies = [
-    "pydantic>=2.7",
-    "pydantic-settings>=2.3",
-    "sentry-sdk>=2.0",
+    "pydantic>=2.13.5",
+    "pydantic-settings>=2.15.0",
+    "sentry-sdk>=2.68.1",
 ]
 
 [project.optional-dependencies]
 dev = [
-    "pytest>=8.2",
+    "pytest>=9.1.1",
     "pytest-asyncio>=0.23",
     "pytest-cov>=5.0",
     "pytest-xdist>=3.6",
-    "ruff>=0.11",
-    "pyright>=1.1.380",
+    "ruff>=0.16.5",
+    "pyright>=1.1.411",
     "bandit>=1.7",
-    "pip-audit>=2.7",
-    "pre-commit>=3.7",
-    "commitizen>=3.27",
+    "pip-audit>=2.10.1",
+    "pre-commit>=4.6.2",
+    "commitizen>=4.18.0",
 ]
 
 [project.urls]
